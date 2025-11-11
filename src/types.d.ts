@@ -1,0 +1,20 @@
+import type { QuestionSet } from './data/questionSets';
+export type GameMode = 'stopwatch' | 'countdown' | 'practice';
+export type OrderStrategy = 'random' | 'alphabetical' | 'region';
+export type MapStyle = 'standard' | 'satellite';
+export type BackgroundTheme = 'aurora' | 'midnight' | 'sunset';
+export type GameSettings = {
+    gameMode: GameMode;
+    countdownDuration: number;
+    orderStrategy: OrderStrategy;
+    mistakesAllowed: number;
+    showHints: boolean;
+    markMissed: boolean;
+    questionSet: QuestionSet;
+    mapStyle: MapStyle;
+    backgroundTheme: BackgroundTheme;
+    reduceMotion: boolean;
+    highContrast: boolean;
+};
+export declare const defaultSettings: GameSettings;
+export declare const themeClasses: Record<BackgroundTheme, string>;

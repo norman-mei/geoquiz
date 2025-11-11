@@ -1,0 +1,18 @@
+[
+  {"provinceName":"Busan","nativeName":"부산광역시","name":"Busan","code":"KR-26","region":"Yeongnam","capital":"Busan","capitalMatchLevel":"province","capitalMatchName":"Busan"},
+  {"provinceName":"Chungcheongbuk-do","nativeName":"충청북도","name":"North Chungcheong","code":"KR-43","region":"Chungcheong","capital":"Cheongju","capitalMatchLevel":"municipality","capitalMatchName":"Cheongju"},
+  {"provinceName":"Chungcheongnam-do","nativeName":"충청남도","name":"South Chungcheong","code":"KR-44","region":"Chungcheong","capital":"Hongseong","capitalMatchLevel":"municipality","capitalMatchName":"Hongseong"},
+  {"provinceName":"Daegu","nativeName":"대구광역시","name":"Daegu","code":"KR-27","region":"Yeongnam","capital":"Daegu","capitalMatchLevel":"province","capitalMatchName":"Daegu"},
+  {"provinceName":"Daejeon","nativeName":"대전광역시","name":"Daejeon","code":"KR-30","region":"Chungcheong","capital":"Daejeon","capitalMatchLevel":"province","capitalMatchName":"Daejeon"},
+  {"provinceName":"Gangwon-do","nativeName":"강원도","name":"Gangwon","code":"KR-42","region":"Gangwon","capital":"Chuncheon","capitalMatchLevel":"municipality","capitalMatchName":"Chuncheon"},
+  {"provinceName":"Gwangju","nativeName":"광주광역시","name":"Gwangju","code":"KR-29","region":"Honam","capital":"Gwangju","capitalMatchLevel":"province","capitalMatchName":"Gwangju"},
+  {"provinceName":"Gyeonggi-do","nativeName":"경기도","name":"Gyeonggi","code":"KR-41","region":"Capital Area","capital":"Suwon","capitalMatchLevel":"municipality","capitalMatchName":"Suwon"},
+  {"provinceName":"Gyeongsangbuk-do","nativeName":"경상북도","name":"North Gyeongsang","code":"KR-47","region":"Yeongnam","capital":"Andong","capitalMatchLevel":"municipality","capitalMatchName":"Andong"},
+  {"provinceName":"Gyeongsangnam-do","nativeName":"경상남도","name":"South Gyeongsang","code":"KR-48","region":"Yeongnam","capital":"Changwon","capitalMatchLevel":"municipality","capitalMatchName":"Changwon"},
+  {"provinceName":"Incheon","nativeName":"인천광역시","name":"Incheon","code":"KR-28","region":"Capital Area","capital":"Incheon","capitalMatchLevel":"province","capitalMatchName":"Incheon"},
+  {"provinceName":"Jeju","nativeName":"제주특별자치도","name":"Jeju","code":"KR-49","region":"Jeju","capital":"Jeju","capitalMatchLevel":"municipality","capitalMatchName":"Jeju"},
+  {"provinceName":"Jeollabuk-do","nativeName":"전라북도","name":"North Jeolla","code":"KR-45","region":"Honam","capital":"Jeonju","capitalMatchLevel":"municipality","capitalMatchName":"Jeonju"},
+  {"provinceName":"Jeollanam-do","nativeName":"전라남도","name":"South Jeolla","code":"KR-46","region":"Honam","capital":"Muan","capitalMatchLevel":"municipality","capitalMatchName":"Muan"},
+  {"provinceName":"Seoul","nativeName":"서울특별시","name":"Seoul","code":"KR-11","region":"Capital Area","capital":"Seoul","capitalMatchLevel":"province","capitalMatchName":"Seoul"},
+  {"provinceName":"Ulsan","nativeName":"울산광역시","name":"Ulsan","code":"KR-31","region":"Yeongnam","capital":"Ulsan","capitalMatchLevel":"province","capitalMatchName":"Ulsan"}
+]

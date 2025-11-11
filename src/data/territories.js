@@ -1,0 +1,37 @@
+import { territoryDots } from './territoryDots';
+const territoryMeta = {
+    DC: { name: 'Washington, DC', region: 'Capital Region', abbreviation: 'DC', category: 'Federal District' },
+    PR: { name: 'Puerto Rico', region: 'Caribbean', abbreviation: 'PR', category: 'Caribbean', capital: 'San Juan' },
+    VI: { name: 'U.S. Virgin Islands', region: 'Caribbean', abbreviation: 'VI', category: 'Caribbean', capital: 'Charlotte Amalie' },
+    GU: { name: 'Guam', region: 'Micronesia', abbreviation: 'GU', category: 'Pacific', capital: 'Hagatna' },
+    MP: { name: 'Northern Mariana Islands', region: 'Micronesia', abbreviation: 'MP', category: 'Pacific', capital: 'Saipan' },
+    AS: { name: 'American Samoa', region: 'Polynesia', abbreviation: 'AS', category: 'Pacific', capital: 'Pago Pago' },
+    BK: { name: 'Baker Island', region: 'Central Pacific', abbreviation: 'BK', category: 'Pacific' },
+    HL: { name: 'Howland Island', region: 'Central Pacific', abbreviation: 'HL', category: 'Pacific' },
+    JV: { name: 'Jarvis Island', region: 'Central Pacific', abbreviation: 'JV', category: 'Pacific' },
+    JT: { name: 'Johnston Atoll', region: 'North Pacific', abbreviation: 'JT', category: 'Pacific' },
+    KG: { name: 'Kingman Reef', region: 'North Pacific', abbreviation: 'KG', category: 'Pacific' },
+    MW: { name: 'Midway Atoll', region: 'North Pacific', abbreviation: 'MW', category: 'Pacific' },
+    NZ: { name: 'Navassa Island', region: 'Caribbean', abbreviation: 'NZ', category: 'Caribbean' },
+    PL: { name: 'Palmyra Atoll', region: 'Central Pacific', abbreviation: 'PL', category: 'Pacific' },
+    WK: { name: 'Wake Island', region: 'North Pacific', abbreviation: 'WK', category: 'Pacific' },
+    BN: { name: 'Bajo Nuevo Bank', region: 'Caribbean', abbreviation: 'BN', category: 'Caribbean' },
+    SR: { name: 'Serranilla Bank', region: 'Caribbean', abbreviation: 'SR', category: 'Caribbean' },
+};
+const coordinatesByCode = Object.fromEntries(territoryDots.map((dot) => [dot.code, dot.coordinates]));
+const bonusCodes = ['DC', 'PR', 'VI', 'GU', 'MP', 'BK', 'HL', 'JV', 'JT', 'KG', 'MW', 'NZ', 'PL', 'WK', 'BN', 'SR'];
+const inhabitedCapitalCodes = ['PR', 'VI', 'GU', 'MP', 'AS'];
+const makeTerritory = (code) => {
+    const base = territoryMeta[code];
+    return {
+        code,
+        name: base.name,
+        region: base.region,
+        abbreviation: base.abbreviation,
+        capital: base.capital,
+        coordinates: coordinatesByCode[code],
+        category: base.category,
+    };
+};
+export const bonusTerritories = bonusCodes.map(makeTerritory);
+export const inhabitedTerritories = inhabitedCapitalCodes.map(makeTerritory);
